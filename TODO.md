@@ -8,3 +8,7 @@ Features that will be implemented in the future:
   * Creation date
   * Project Website URL if exists
   * Project Github Repo URL if exists
+  Project data has to be persisted somehow. The markdown content is persisted as files, the rest should be saved in some kind of database. Data 
+  storage will have to be implemented with Docker volumes. How is the database going to work in development, where no docker container has to run?
+
+
