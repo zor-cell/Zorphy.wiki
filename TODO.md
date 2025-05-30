@@ -16,6 +16,7 @@ Features that will be implemented in the future:
 
 * Backend Performance
   It is very important to have a well performing Spring Boot backend running. Spring Boot multithreading for intensive requests should be configured.
+  * Very intensive computations (like connect 4 AI moves) happen async in their own thread pool. This doesn't block the Tomcat Server thread pool, such that other endpoints are not affected. So many requests to a computation intensive endpoint only slow this endpoint down.
 
 * Project Migration
   All of my coding projects, that used to be hosted on static websites, are hosted with the backend and frontend server. All computations happen on the backend in Java for cleaner, more performant code. Projects that don't run on websites are only found on the projects page without a website URL.
