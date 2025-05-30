@@ -14,6 +14,12 @@ Features that will be implemented in the future:
 * Websocket protocol
   Some projects require Websockets. The backend provides Websocket server endpoint, with which socket clients can connect to. Spring Boot supports Websockets.
 
+* Backend Session Management
+  The backend server manages sessions for the projects? Game states for games, session information etc. for better UX.
+
+* HTTPS protocol
+  The backend should use the HTTPS protocol.
+
 * Backend Performance
   It is very important to have a well performing Spring Boot backend running. Spring Boot multithreading for intensive requests should be configured.
   * Very intensive computations (like connect 4 AI moves) happen async in their own thread pool. This doesn't block the Tomcat Server thread pool, such that other endpoints are not affected. So many requests to a computation intensive endpoint only slow this endpoint down.
