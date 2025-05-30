@@ -12,6 +12,12 @@ Features that will be implemented in the future:
   storage will have to be implemented with Docker volumes. How is the database going to work in development, where no docker container has to run?
 
 * Websocket protocol
-  Some projects require WebSockets. The backend provides Websocket server endpoint, with which socket clients can connect to. Spring Boot supports Webscokets.
+  Some projects require Websockets. The backend provides Websocket server endpoint, with which socket clients can connect to. Spring Boot supports Websockets.
+
+* Backend Performance
+  It is very important to have a well performing Spring Boot backend running. Spring Boot multithreading for intensive requests should be configured.
+
+* Project Migration
+  All of my coding projects, that used to be hosted on static websites, are hosted with the backend and frontend server. All computations happen on the backend in Java for cleaner, more performant code. Projects that don't run on websites are only found on the projects page without a website URL.
 
 
