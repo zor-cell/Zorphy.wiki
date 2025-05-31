@@ -19,6 +19,10 @@ Features that will be implemented in the future:
 
   The backend server manages sessions for the projects? Game states for games, session information etc. for better UX.
 
+* Backend data persistence
+
+  The backend should persist data with a database to be able to save game results etc. The database runs on its own docker container that uses a PostgreSQL volume to persist data. This database is connected via the docker network to be used with the backend server. This ensures that the database can run in development without having to run the backend server container.
+
 * HTTPS protocol
 
   The backend should use the HTTPS protocol.
