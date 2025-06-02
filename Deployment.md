@@ -1,0 +1,1 @@
+The web application consists of a spring boot backend server, a nginx frontend server (hosts content built with angular) and a PostgreSQL database server. 
