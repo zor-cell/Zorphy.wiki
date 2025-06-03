@@ -27,6 +27,8 @@ The tunnel is configured to expose the following services:
 * frontend - [https://zorphy.net](https://zorphy.net)
 * SSH - The SSH connection is configured to allow access to my host network via SSH from anywhere. The login is public key-only, so that the server can only be accessed from my devices.
 
+The tunnel connection works with **cloudflared**, a lightweight server-side daemon that is installed on the host server.
+
 # Local Deployment
 The local development is more straightforward but still worth mentioning.
 
