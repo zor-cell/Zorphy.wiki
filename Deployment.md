@@ -32,11 +32,23 @@ The tunnel connection works with **cloudflared**, a lightweight server-side daem
 # Development Deployment
 In development many changes occur frequently, which is why always running the docker containers can be slow and tedious. This is why running the services manually is better suited for development.
 
+## Environment variables
+To keep confidential information hidden, a `.env` file is used with the following properties:
+```
+POSTGRES_HOST=localhost
+POSTGRES_PORT=8022
+POSTGRES_USER=x
+POSTGRES_PASSWORD=x
+POSTGRES_DB=x
+```
+
 ## Backend
 To run the backend server locally, run the following command in the directory `backend/`:
-
+`mvn spring:boot-run`
 
 ## Frontend
+To run the frontend server locally, run the following command in the directory `frontend/`:
+
 
 Commands:
 frontend: ng serve
