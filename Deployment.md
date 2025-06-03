@@ -45,11 +45,9 @@ POSTGRES_DB=x
 ## Backend
 To run the backend server locally, run the following command in the directory `backend/`:
 `mvn spring:boot-run`
+Environment variables have to be set in terminal for this to work correctly.
 
 ## Frontend
 To run the frontend server locally, run the following command in the directory `frontend/`:
-
-
-Commands:
-frontend: ng serve
-backend: mvn spring:boot-run with .env file
+`npm install`
+`ng serve`
