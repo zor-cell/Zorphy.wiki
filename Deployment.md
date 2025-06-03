@@ -29,10 +29,14 @@ The tunnel is configured to expose the following services:
 
 The tunnel connection works with **cloudflared**, a lightweight server-side daemon that is installed on the host server.
 
-# Local Deployment
-The local development is more straightforward but still worth mentioning.
+# Development Deployment
+In development many changes occur frequently, which is why always running the docker containers can be slow and tedious. This is why running the services manually is better suited for development.
 
-For deployment always starting docker containers can be very tedious, so I prefer running the frontend and backend applications manually, while the database server still runs in its own docker container.
+## Backend
+To run the backend server locally, run the following command in the directory `backend/`:
+
+
+## Frontend
 
 Commands:
 frontend: ng serve
