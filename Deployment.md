@@ -20,7 +20,14 @@ This allows for clean service separation and if necessary services can easily co
 Since many services with different dependencies have to be running in parallel, docker is the perfect option for hosting my app. I am hosting multiple service containers at once using docker-compose on the GitHub runner.
 
 ### Cloudflare
-Since the services are running in my home network, they have to be exposed to the internet. This is done via Cloudflare tunneling, so no network ports have to be exposed and connections are made securely.
+As mentioned, the services are running on the Raspberry Pi in my home network. They need to be exposed to the internet, which is done with **Cloudflare** tunneling. This avoids exposing my home network ports to the internet, which would be a security vulnerability. The Cloudflare tunnel acts as a reverse proxy so my services are only exposed to the Cloudflare global network.
+
+The tunnel is configured to expose the following services:
+* backend - [https://server.zorphy.net](https://server.zorphy.net/)
+* frontend - [https://zorphy.net](https://zorphy.net)
+* SSH - [ssh://ssh.zorphy.net](ssh://ssh.zorphy.net)
+
+The SSH connection is configured to allow access to my host network via SSH from anywhere. 
 
 # Local Deployment
 The local development is more straightforward but still worth mentioning.
