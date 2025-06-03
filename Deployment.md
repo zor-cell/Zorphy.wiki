@@ -29,6 +29,8 @@ The tunnel is configured to expose the following services:
 
 The tunnel connection works with **cloudflared**, a lightweight server-side daemon that is installed on the host server.
 
+***
+
 # Development Deployment
 In development many changes occur frequently, which is why always running the docker containers can be slow and tedious. This is why running the services manually is better suited for development.
 
