@@ -4,7 +4,7 @@ The web application consists of multiple services which need to be deployed to t
 To properly deploy the app on any code updates for anyone to use online, a few steps are required. The design choices and security policies are explained in detail below.
 
 ## CI/CD Pipeline
-A self-hosted GitHub runner is used to deploy code on push to the master branch automatically. This GitHub runner is a **Raspberry Pi 5** in my home network.
+A self-hosted GitHub runner is used to deploy code, that is pushed to the master branch, automatically. This GitHub runner is a **Raspberry Pi 5** in my home network.
 
 In the pipeline deployment, environment variables are used for information like database credentials. These variables are defined in GitHub secrets, so the runner can access them.
 
