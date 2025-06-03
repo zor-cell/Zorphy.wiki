@@ -46,7 +46,9 @@ POSTGRES_DB=x
 
 ## Backend
 To run the backend server locally, run the following command in the directory `backend/`:
-`mvn spring:boot-run`
+```
+mvn spring:boot-run
+```
 Environment variables have to be set in terminal for this to work correctly.
 
 ## Frontend
