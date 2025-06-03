@@ -58,6 +58,7 @@ ng serve
 
 ## Database
 The database has to persist data locally, which is why simply running the database docker container locally is the easiest way to use it.
+
 Run this command in the main directory:
 ```
 docker compose up db
