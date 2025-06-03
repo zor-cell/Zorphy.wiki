@@ -49,5 +49,16 @@ Environment variables have to be set in terminal for this to work correctly.
 
 ## Frontend
 To run the frontend server locally, run the following command in the directory `frontend/`:
-`npm install`
-`ng serve`
+```
+npm install
+```
+```
+ng serve
+```
+
+## Database
+The database has to persist data locally, which is why simply running the database docker container locally is the easiest way to use it.
+Run this command in the main directory:
+```
+docker compose up db
+```
