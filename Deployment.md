@@ -1,4 +1,4 @@
-The web application consists of multiple services, that are deployed on a self-hosted GitHub runner. This GitHub runner is a Raspberry Pi 5, which is always running in my home network.
+The web application consists of multiple services which need to be deployed to the internet. This page goes into detail about the deployment process for production and devolopment.
 
 # Production Deployment
 This section goes into detail on how the deployment process of the finished production app looks like.
