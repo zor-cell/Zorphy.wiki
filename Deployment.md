@@ -38,8 +38,6 @@ In development many changes occur frequently, which is why always running the do
 ## Environment variables
 To keep confidential information hidden, a `.env` file is used with the following properties:
 ```
-POSTGRES_HOST=localhost
-POSTGRES_PORT=8022
 POSTGRES_USER=x
 POSTGRES_PASSWORD=x
 POSTGRES_DB=x
@@ -61,10 +59,10 @@ npm install
 ng serve
 ```
 
-## Database
-The database has to persist data locally, which is why simply running the database docker container locally is the easiest way to use it.
+## Database / Session storage
+The database and session storage has to persist data locally, which is why simply running the database docker container locally is the easiest way to use it.
 
 Run this command in the main directory:
 ```
-docker compose up db
+docker compose up postgres redis
 ```
