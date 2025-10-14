@@ -13,6 +13,7 @@ The app currently consists of the following services:
 * **Spring Boot** backend server
 * **nginx** frontend server (files are built with **Angular**)
 * **PostgreSQL** database server
+* **Redis** session storage
 
 To manage and host all of these services the app is using **Docker**, more specifically **Docker Compose**. Each service runs in a different docker container that expose necessary ports to the Raspberry Pi host server.
 This allows for clean service separation and if necessary services can easily connect to each other through the Docker Compose Network.
